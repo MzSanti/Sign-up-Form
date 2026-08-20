@@ -1,0 +1,98 @@
+@font-face {
+    font-family: "OdinFont";
+    src: url("Norse.otf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+}
+
+#div-logo {
+    background-image: url(foto1.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 600px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#div-negro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 100vh;
+    height: 200px;
+}
+
+#logo { 
+    background-image: url(logo-odin.png);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 150px;
+    opacity: 1;
+}
+
+#odin {
+    font-family: "OdinFont", sans-serif;
+    font-size: 130px;
+    color: white
+}
+
+#div-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+}
+
+#login {
+    display: flex;
+    width: 100%;
+    height: 300px;
+    background-color: white;
+    box-shadow: 0 5px 5px rgb(195, 188, 188);
+    border-top: solid 1px rgb(237, 229, 229);
+}
+
+#form {
+    width: 75%;
+    height: 100%;
+}
+
+#div-blanco {
+    width: 25%;
+    height: 100%;
+    background-color: black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 10px;
+}
+
+label {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+input {
+    width: 100%;
+    height: 40px;
+    box-sizing: border-box;
+    border: 1px solid;
+}
